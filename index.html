@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Seesaw Simulation</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="app">
+        <h1>Seesaw Simulation</h1>
+
+        <div class="controls">
+            <div class="weights">
+                <span>Left weight: <strong id="leftWeight">0</strong> kg</span>
+                <span>Right weight: <strong id="rightWeight">0</strong> kg</span>
+            </div>
+            <div class="buttons">
+                <button id="resetBtn" title="Remove all objects">Reset</button>
+                <label><input id="showWeights" type="checkbox" checked> Show weight labels</label>
+            </div>
+        </div>
+
+        <div id="arena" class="arena">
+            <div id="seesawContainer" class="seesaw-container">
+                <div id="plank" class="plank" role="button" aria-label="Seesaw plank, click to drop weights">
+
+                    <div id="objectsLayer" class="objects-layer"></div>
+                </div>
+
+                <div id="pivot" class="pivot" aria-hidden="true"></div>
+            </div>
+
+        </div>
+
+        <p class="note">Click directly on the plank to drop a random 1–10 kg object at that position.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
